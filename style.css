@@ -192,6 +192,10 @@ body {
   border-color: #d9c3cc;
 }
 
+.social-discord:hover {
+  border-color: #b8beff;
+}
+
 .icon-box {
   width: 52px;
   height: 52px;
